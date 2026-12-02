@@ -39,7 +39,7 @@ const sections = [
 
 export default function PrivacyPage() {
   return (
-    <div className="mx-auto w-full max-w-3xl px-6 pb-24 pt-32 md:px-10 md:pb-32 md:pt-40">
+    <div className="mx-auto w-full max-w-3xl px-6 pb-24 pt-16 md:px-10 md:pb-32 md:pt-24">
       <p className="label">PRIVACY POLICY</p>
       <h1 className="mt-4 font-jp text-3xl font-bold text-white md:text-4xl">プライバシーポリシー</h1>
       <p className="mt-6 text-sm leading-jp text-halo/70">

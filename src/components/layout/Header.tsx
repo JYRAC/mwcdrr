@@ -1,11 +1,13 @@
 "use client";
 
 import { AnimatePresence, m, useScroll, useSpring } from "framer-motion";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import Logo from "@/components/ui/Logo";
 import { navItems, siteConfig } from "@/data/site";
 
 export default function Header() {
+  const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const { scrollYProgress } = useScroll();
@@ -29,6 +31,11 @@ export default function Header() {
       document.body.style.overflow = "";
     };
   }, [open]);
+
+  // プライバシーポリシーではヘッダーを出さない。
+  // ナビのアンカー（#about 等）はトップページにしか存在せず、このページでは飛べないため。
+  // 戻り導線はページ末尾の BACK TO TOP ボタンが担う。
+  if (pathname === "/privacy") return null;
 
   return (
     <header
