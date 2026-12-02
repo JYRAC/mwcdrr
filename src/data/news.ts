@@ -13,6 +13,14 @@ export type NewsItem = {
 /** LATEST NEWS。上に足していくだけで新着として表示されます。 */
 export const newsData: NewsItem[] = [
   {
+    date: "2026.12",
+    datetime: "2026-12-02",
+    category: "MESSAGE",
+    title: "水鳥真美さんから応援メッセージをいただきました",
+    body: "元国連事務総長特別代表（防災担当）の水鳥真美さんから、第1回大会への応援メッセージをいただきました。",
+    href: "#message",
+  },
+  {
     date: "2026.09",
     datetime: "2026-09-01",
     category: "STAFF",

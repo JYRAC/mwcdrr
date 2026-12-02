@@ -21,9 +21,9 @@ export type Person = {
 export const peopleData: Person[] = [
   { role: "実行委員長", roleEn: "SECRETARY-GENERAL", name: "", bio: "第1回大会の全体統括。" },
   { role: "副実行委員長", roleEn: "DEPUTY SECRETARY-GENERAL", name: "", bio: "会議運営と各部の調整。" },
-  { role: "総務部", roleEn: "GENERAL AFFAIRS", name: "", bio: "会場・当日運営・会計。", recruiting: true },
-  { role: "広報部", roleEn: "PUBLIC RELATIONS", name: "", bio: "SNS・Web・デザイン。", recruiting: true },
-  { role: "渉外部", roleEn: "EXTERNAL RELATIONS", name: "", bio: "後援・協賛・専門家との連携。", recruiting: true },
+  { role: "総務部", roleEn: "GENERAL AFFAIRS", name: "", bio: "会場・当日運営・会計。" },
+  { role: "広報部", roleEn: "PUBLIC RELATIONS", name: "", bio: "SNS・Web・デザイン。" },
+  { role: "渉外部", roleEn: "EXTERNAL RELATIONS", name: "", bio: "後援・協賛・専門家との連携。" },
   { role: "アドバイザー", roleEn: "ADVISOR", name: "", bio: "防災・国際協力分野からの助言。" },
 ];
 

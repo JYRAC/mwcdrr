@@ -35,14 +35,20 @@ export default function Join() {
                     </li>
                   ))}
                 </ul>
-                <a
-                  href={track.ctaUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-8 inline-flex w-full justify-center rounded-full bg-gold px-8 py-4 font-display text-[0.72rem] font-semibold tracking-[0.22em] text-ink transition-all duration-300 hover:bg-white hover:shadow-[0_0_45px_rgba(242,203,106,0.35)] sm:w-auto"
-                >
-                  {track.ctaLabel}
-                </a>
+                {track.open && track.ctaUrl ? (
+                  <a
+                    href={track.ctaUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-8 inline-flex w-full justify-center rounded-full bg-gold px-8 py-4 font-display text-[0.72rem] font-semibold tracking-[0.22em] text-ink transition-all duration-300 hover:bg-white hover:shadow-[0_0_45px_rgba(242,203,106,0.35)] sm:w-auto"
+                  >
+                    {track.ctaLabel}
+                  </a>
+                ) : (
+                  <span className="mt-8 inline-flex w-full justify-center rounded-full border border-dashed border-white/20 px-8 py-4 font-display text-[0.72rem] font-semibold tracking-[0.22em] text-white/40 sm:w-auto">
+                    {track.ctaLabel}
+                  </span>
+                )}
               </div>
             </div>
           </article>

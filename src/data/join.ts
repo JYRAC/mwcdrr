@@ -24,10 +24,10 @@ export const joinData: JoinTrack[] = [
     lead: "第1回大会を、\n一緒につくる。",
     body: "会議の設計、議題の研究、広報、渉外。前例がないぶん、決めることはすべて自分たちの手の中にあります。防災の知識も、模擬国連の経験も、入口では問いません。",
     points: ["中高生・大学生歓迎", "オンライン中心の活動", "経験不問・全国から参加可"],
-    ctaLabel: "APPLY NOW",
+    ctaLabel: "募集は終了しました",
     ctaUrl: siteConfig.applyUrl,
     featured: true,
-    open: true,
+    open: false,
   },
   {
     id: "delegate",

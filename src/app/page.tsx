@@ -8,6 +8,7 @@ import Faq from "@/components/sections/Faq";
 import Hero from "@/components/sections/Hero";
 import Intro from "@/components/sections/Intro";
 import Join from "@/components/sections/Join";
+import Message from "@/components/sections/Message";
 import News from "@/components/sections/News";
 import Partners from "@/components/sections/Partners";
 import People from "@/components/sections/People";
@@ -44,6 +45,7 @@ export default function Home() {
       />
       <Hero />
       <Intro />
+      <Message />
       <About />
       <Experience />
       <Conference />
