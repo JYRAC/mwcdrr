@@ -29,6 +29,8 @@ export const messageData = {
     "元国連事務総長特別代表（防災担当）として、私はJYRACとその活動に対し、全面的な支持を表明したいと思います。",
     "皆さんこそが、持続可能で安全な未来に向けて、私たちの世界に根本的な変革をもたらすことのできる世代です。",
   ],
+  /** 日本語訳のクレジット（対訳の下に小さく表示） */
+  translationCredit: "※日本語訳：模擬国連防災世界会議2027実行委員会",
   /** 写真（任意）。例: "/message/mizutori.jpg" */
   photo: "/message/mizutori-shiga.jpg" as string | undefined,
   /** 写真のキャプション（写真がある時だけ表示） */

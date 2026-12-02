@@ -58,6 +58,7 @@ export default function Message() {
                     <p key={paragraph.slice(0, 16)}>{paragraph}</p>
                   ))}
                 </div>
+                <p className="mt-5 text-xs leading-relaxed text-white/35">{messageData.translationCredit}</p>
               </div>
             </Reveal>
 
