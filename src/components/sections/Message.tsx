@@ -3,8 +3,8 @@ import { messageData } from "@/data/message";
 
 /**
  * SPECIAL MESSAGE（水鳥真美さんからの応援メッセージ）。
- * 番号付きセクションの手前に置く特設枠なので、Section ではなく
- * Intro と同じ独立レイアウトにしています（既存の通し番号は崩しません）。
+ * 支持・応援の文脈に合わせて、番号付きセクションには組み込まず
+ * Partners の後ろに置く特設枠にしています（既存の通し番号は崩しません）。
  * 英語を大きく正文として見せ、日本語は対訳として小さく添えます。
  */
 export default function Message() {
@@ -13,7 +13,7 @@ export default function Message() {
   const closing = paragraphsEn[paragraphsEn.length - 1];
 
   return (
-    <section id="message" className="relative scroll-mt-20 bg-gradient-to-b from-white/[0.02] to-transparent py-24 md:py-36">
+    <section id="message" className="relative scroll-mt-20 bg-gradient-to-b from-white/[0.02] to-transparent py-20 md:py-32">
       <div className="mx-auto w-full max-w-content px-6 md:px-10">
         <Reveal y={0}>
           <div className="mb-10 flex items-center gap-4 md:mb-14">
@@ -43,7 +43,7 @@ export default function Message() {
 
           <div>
             <Reveal>
-              <div className="space-y-6 text-base leading-[1.95] text-halo/85 md:text-[1.3rem] md:leading-[1.9]">
+              <div className="space-y-6 text-pretty text-base leading-[1.95] text-halo/85 md:text-[1.3rem] md:leading-[1.9]">
                 {lead.map((paragraph) => (
                   <p key={paragraph.slice(0, 24)}>{paragraph}</p>
                 ))}
@@ -53,7 +53,7 @@ export default function Message() {
 
             <Reveal delay={0.1}>
               <div className="mt-10">
-                <div className="space-y-4 text-sm leading-jp text-halo/55">
+                <div className="space-y-4 text-pretty text-sm leading-jp text-halo/55">
                   {paragraphsJa.map((paragraph) => (
                     <p key={paragraph.slice(0, 16)}>{paragraph}</p>
                   ))}
@@ -89,7 +89,7 @@ export default function Message() {
                     width={1024}
                     height={682}
                     loading="lazy"
-                    className="w-full rounded-2xl border border-white/10 object-cover"
+                    className="aspect-[1024/682] w-full rounded-2xl border border-white/10 object-cover shadow-[0_24px_60px_-30px_rgba(76,29,149,0.8)]"
                   />
                   <figcaption className="mt-3 text-xs leading-relaxed text-white/40">
                     {messageData.photoCaption}

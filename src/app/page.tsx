@@ -45,7 +45,6 @@ export default function Home() {
       />
       <Hero />
       <Intro />
-      <Message />
       <About />
       <Experience />
       <Conference />
@@ -54,6 +53,7 @@ export default function Home() {
       <Join />
       <People />
       <Partners />
+      <Message />
       <News />
       <Resources />
       <Faq />

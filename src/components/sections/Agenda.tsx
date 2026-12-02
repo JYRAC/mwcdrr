@@ -47,7 +47,7 @@ export default function Agenda() {
           <div className="max-w-3xl">
             <Reveal>
               <p className="label">THE FIRST AGENDA</p>
-              <h3 className="mt-4 font-jp text-2xl font-bold leading-relaxed text-white md:text-4xl">
+              <h3 className="mt-4 text-balance font-jp text-2xl font-bold leading-relaxed text-white md:text-4xl">
                 {agendaData.title}
               </h3>
               {agendaData.titleEn && (
