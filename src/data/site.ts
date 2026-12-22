@@ -4,7 +4,7 @@
  */
 export const siteConfig = {
   abbr: "MWCDRR",
-  nameJa: "第1回 模擬防災国連",
+  nameJa: "第1回 模擬国連防災世界会議",
   nameEn: "Model World Conference on Disaster Risk Reduction",
   editionEn: "1st Model World Conference on Disaster Risk Reduction",
   tagline: "Hope for the best, prepare for the worst.",

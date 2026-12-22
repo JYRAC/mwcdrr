@@ -1,6 +1,6 @@
 # MWCDRR 公式サイト
 
-第1回 模擬防災国連（1st Model World Conference on Disaster Risk Reduction）の公式Webサイトです。
+第1回 模擬国連防災世界会議（1st Model World Conference on Disaster Risk Reduction）の公式Webサイトです。
 主催：NPO法人日本若者防災復興協会（JYRAC）
 
 - 開催：2027年3月予定 / 東京都
@@ -164,7 +164,7 @@ Next.js 16（App Router）/ TypeScript / Tailwind CSS 3 / Framer Motion 13
 - [ ] `src/app/privacy/page.tsx` のプライバシーポリシー本文を JYRAC で確認
 - [ ] 応募フォームのURLが最新か確認
 - [ ] SNSでシェアして OGP 画像（`public/og.png`）の表示を確認
-- [ ] 名称の統一：ロゴの日本語表記は「模擬国連防災世界会議」、サイト本文は「模擬防災国連」です。どちらを正式名称にするか決めて揃えてください（本文側は `src/data/site.ts` と各セクションの文言で変更できます）
+- [x] 名称の統一：正式名称は「模擬国連防災世界会議」に統一済み（2026-12-22）
 
 ---
 

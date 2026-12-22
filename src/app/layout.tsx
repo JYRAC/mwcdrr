@@ -7,9 +7,9 @@ import Starfield from "@/components/ui/Starfield";
 import WorldDotsDefs from "@/components/ui/WorldDotsDefs";
 import { siteConfig } from "@/data/site";
 
-const title = "第1回 模擬防災国連 | MWCDRR 2027 TOKYO";
+const title = "第1回 模擬国連防災世界会議 | MWCDRR 2027 TOKYO";
 const description =
-  "2027年春、東京で開催予定の第1回模擬防災国連。各国代表として防災・災害リスク削減・国際協力について議論する、若者向けシミュレーション型国際会議です。";
+  "2027年春、東京で開催予定の第1回模擬国連防災世界会議。各国代表として防災・災害リスク削減・国際協力について議論する、若者向けシミュレーション型国際会議です。";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     template: "%s | MWCDRR",
   },
   description,
-  keywords: ["模擬防災国連", "MWCDRR", "模擬国連", "防災", "災害リスク削減", "国際会議", "中高生", "大学生", "JYRAC"],
+  keywords: ["模擬国連防災世界会議", "模擬防災国連", "MWCDRR", "模擬国連", "防災", "災害リスク削減", "国際会議", "中高生", "大学生", "JYRAC"],
   authors: [{ name: siteConfig.organizer, url: siteConfig.organizerUrl }],
   creator: siteConfig.organizer,
   alternates: { canonical: "/" },

@@ -29,7 +29,7 @@ export default function Intro() {
           <Reveal delay={0.1}>
             <div className="space-y-6 text-[0.95rem] leading-jp text-halo/75 md:text-base">
               <p>
-                模擬防災国連は、各国の代表として災害リスク、防災政策、国際協力について議論し、世界の防災のあり方を考えるシミュレーション型国際会議です。
+                模擬国連防災世界会議は、各国の代表として災害リスク、防災政策、国際協力について議論し、世界の防災のあり方を考えるシミュレーション型国際会議です。
               </p>
               <p className="font-jp text-lg font-medium leading-relaxed text-white md:text-xl">
                 「模擬国連」の仕組みを、

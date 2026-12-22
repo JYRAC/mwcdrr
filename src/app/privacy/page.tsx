@@ -3,7 +3,7 @@ import { siteConfig } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "プライバシーポリシー",
-  description: "第1回模擬防災国連（MWCDRR）公式サイトにおける個人情報の取り扱いについて。",
+  description: "第1回模擬国連防災世界会議（MWCDRR）公式サイトにおける個人情報の取り扱いについて。",
   robots: { index: false, follow: true },
 };
 
@@ -43,7 +43,7 @@ export default function PrivacyPage() {
       <p className="label">PRIVACY POLICY</p>
       <h1 className="mt-4 font-jp text-3xl font-bold text-white md:text-4xl">プライバシーポリシー</h1>
       <p className="mt-6 text-sm leading-jp text-halo/70">
-        {siteConfig.organizer}（以下「当協会」）は、第1回模擬防災国連（MWCDRR）の運営にあたり、以下のとおり個人情報を取り扱います。
+        {siteConfig.organizer}（以下「当協会」）は、第1回模擬国連防災世界会議（MWCDRR）の運営にあたり、以下のとおり個人情報を取り扱います。
       </p>
 
       <div className="mt-12 space-y-10">

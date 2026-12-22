@@ -33,6 +33,6 @@ export const newsData: NewsItem[] = [
     datetime: "2026-09-01",
     category: "WEBSITE",
     title: "Official Website Open",
-    body: "第1回 模擬防災国連の公式Webサイトを公開しました。",
+    body: "第1回 模擬国連防災世界会議の公式Webサイトを公開しました。",
   },
 ];

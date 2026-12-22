@@ -18,7 +18,7 @@ export default function About() {
           <div>
             <h3 className="font-display text-sm font-medium tracking-[0.22em] text-gold">MWCDRR</h3>
             <p className="mt-4 text-[0.95rem] leading-jp text-halo/75">
-              模擬防災国連は、その舞台を「国連防災世界会議」に移した会議です。議題は、世界が抱える災害リスクと、私たちがどう備えるか。
+              模擬国連防災世界会議は、その舞台を「国連防災世界会議」に移した会議です。議題は、世界が抱える災害リスクと、私たちがどう備えるか。
             </p>
           </div>
         </Reveal>
