@@ -5,7 +5,7 @@
 
 - 開催：2027年3月予定 / 東京都
 - Instagram：[@mwcdrr_jyrac](https://www.instagram.com/mwcdrr_jyrac/)
-- Mail：jyrac.pr@gmail.com
+- Mail：info@jyrac.stki.org
 
 ---
 
