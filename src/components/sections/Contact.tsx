@@ -57,9 +57,25 @@ export default function Contact() {
       </ul>
 
       <Reveal delay={0.1}>
-        <p className="mt-10 text-xs leading-jp text-white/35">
-          取材・後援・協賛・共催のご相談も、上記メールアドレスまでお問い合わせください。
-        </p>
+        <a
+          href="/contact"
+          className="group mt-6 flex flex-col gap-5 rounded-3xl border border-gold/30 bg-gradient-to-br from-royal/30 via-deep/50 to-abyss/80 p-8 transition-colors duration-500 hover:border-gold/60 md:flex-row md:items-center md:justify-between md:p-10"
+        >
+          <span>
+            <span className="font-display text-[0.62rem] tracking-[0.24em] text-gold">
+              CONTACT FORM
+            </span>
+            <span className="mt-3 block font-jp text-xl font-bold text-white md:text-2xl">
+              お問い合わせフォーム
+            </span>
+            <span className="mt-2 block text-sm leading-jp text-halo/65">
+              参加、協賛・後援・共催、取材など、大会に関するご相談はこちらからお送りください。
+            </span>
+          </span>
+          <span className="inline-flex shrink-0 justify-center rounded-full bg-gold px-7 py-3.5 font-display text-[0.68rem] font-semibold tracking-[0.2em] text-ink transition-all duration-300 group-hover:bg-white group-hover:shadow-[0_0_35px_rgba(242,203,106,0.35)]">
+            OPEN FORM
+          </span>
+        </a>
       </Reveal>
     </Section>
   );

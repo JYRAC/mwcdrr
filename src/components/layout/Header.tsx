@@ -37,6 +37,10 @@ export default function Header() {
   // 戻り導線はページ末尾の BACK TO TOP ボタンが担う。
   if (pathname === "/privacy") return null;
 
+  // サブページ（/contact 等）からは、トップページのアンカーへ戻れるよう "/" を前置する
+  const resolveHref = (href: string) =>
+    href.startsWith("#") && pathname !== "/" ? `/${href}` : href;
+
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-colors duration-500 ${
@@ -44,7 +48,7 @@ export default function Header() {
       }`}
     >
       <div className="mx-auto flex h-16 w-full max-w-content items-center justify-between px-6 md:h-20 md:px-10">
-        <a href="#top" className="transition-opacity hover:opacity-75" aria-label="MWCDRR トップへ">
+        <a href={resolveHref("#top")} className="transition-opacity hover:opacity-75" aria-label="MWCDRR トップへ">
           <Logo className="h-6 w-auto md:h-7" />
         </a>
 
@@ -52,7 +56,7 @@ export default function Header() {
           {navItems.map((item) => (
             <a
               key={item.href}
-              href={item.href}
+              href={resolveHref(item.href)}
               className="group relative font-display text-[0.7rem] font-medium tracking-[0.2em] text-white/65 transition-colors hover:text-white"
             >
               {item.label}
@@ -60,7 +64,7 @@ export default function Header() {
             </a>
           ))}
           <a
-            href="#join"
+            href={resolveHref("#join")}
             className="rounded-full bg-gold px-5 py-2.5 font-display text-[0.7rem] font-semibold tracking-[0.2em] text-ink transition-all duration-300 hover:bg-white hover:shadow-[0_0_30px_rgba(242,203,106,0.35)]"
           >
             JOIN US
@@ -111,7 +115,7 @@ export default function Header() {
               {navItems.map((item, i) => (
                 <m.a
                   key={item.href}
-                  href={item.href}
+                  href={resolveHref(item.href)}
                   onClick={() => setOpen(false)}
                   initial={{ opacity: 0, y: 8 }}
                   animate={{ opacity: 1, y: 0 }}
@@ -122,7 +126,7 @@ export default function Header() {
                 </m.a>
               ))}
               <a
-                href="#join"
+                href={resolveHref("#join")}
                 onClick={() => setOpen(false)}
                 className="mt-8 rounded-full bg-gold px-6 py-4 text-center font-display text-sm font-semibold tracking-[0.2em] text-ink"
               >

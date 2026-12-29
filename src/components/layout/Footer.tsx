@@ -49,6 +49,12 @@ export default function Footer() {
               MAIL
             </a>
             <a
+              href="/contact"
+              className="font-display text-[0.72rem] tracking-[0.2em] text-white/60 transition-colors hover:text-gold"
+            >
+              CONTACT FORM
+            </a>
+            <a
               href="/privacy"
               className="font-display text-[0.72rem] tracking-[0.2em] text-white/60 transition-colors hover:text-gold"
             >

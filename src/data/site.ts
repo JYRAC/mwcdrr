@@ -19,6 +19,10 @@ export const siteConfig = {
   instagramUrl: "https://www.instagram.com/mwcdrr_jyrac/",
   email: "jyrac.pr@gmail.com",
   applyUrl: "https://forms.gle/hkSQi2uSmfhiGKni7",
+  /** お問い合わせ用Googleフォーム */
+  contactFormUrl: "https://forms.gle/59uksCc6ugRVwN2f9",
+  contactFormEmbedUrl:
+    "https://docs.google.com/forms/d/e/1FAIpQLSdMZlFYGpbBfUQN2gyQiETUtjq9lZZwsPkrutWolvUZYrLINg/viewform?embedded=true",
   /** 本番ドメインが決まったら書き換えてください（OGP・sitemap に使用） */
   url: "https://mwcdrr.jyrac.stki.org",
   /** 開催都市の座標。ヒーローや地図の演出に使用 */
@@ -33,7 +37,7 @@ export const navItems = [
   { label: "JOIN", href: "#join" },
   { label: "NEWS", href: "#news" },
   { label: "RESOURCES", href: "#resources" },
-  { label: "CONTACT", href: "#contact" },
+  { label: "CONTACT", href: "/contact" },
 ] as const;
 
 /** 未確定項目の共通表記 */
