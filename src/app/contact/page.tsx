@@ -27,7 +27,7 @@ export default function ContactPage() {
           src={siteConfig.contactFormEmbedUrl}
           title="MWCDRR お問い合わせフォーム"
           loading="lazy"
-          className="relative block h-[1800px] w-full rounded-[1.25rem] border-0 bg-white md:h-[1650px]"
+          className="relative block h-[2700px] w-full rounded-[1.25rem] border-0 bg-white md:h-[2500px]"
         />
       </div>
 
