@@ -17,7 +17,7 @@ export const siteConfig = {
   organizerUrl: "https://jyrac.stki.org/",
   instagram: "@mwcdrr_jyrac",
   instagramUrl: "https://www.instagram.com/mwcdrr_jyrac/",
-  email: "jyrac.pr@gmail.com",
+  email: "info@jyrac.stki.org",
   applyUrl: "https://forms.gle/hkSQi2uSmfhiGKni7",
   /** お問い合わせ用Googleフォーム */
   contactFormUrl: "https://forms.gle/59uksCc6ugRVwN2f9",
